@@ -1,0 +1,61 @@
+# Monta a parte 2 corrigida da tradução do Hollow Fragment (versão 1.0.1) e anexa na release.
+# Correção: o exportador antigo trocou 12 bytes de 2 scripts (conversas da Argo e da Silica) e o jogo travava.
+# Este arquivo não tem nada do jogo: só baixa a parte 2 publicada, confere o SHA-256, zera os 12 bytes
+# (posições abaixo), confere o SHA-256 dos 2 scripts corrigidos e monta o ZIP com o resto igual.
+name: Hollow Fragment 1.0.1 - parte 2 corrigida
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar a parte 2 publicada e conferir
+        run: |
+          curl -sSfL -o fragment_parte2.zip "https://github.com/${{ github.repository }}/releases/download/sao-re-hf-v1.0/fragment_parte2.zip"
+          echo "f7342e0bdfaa178d4f6082b4f37988d54118de435e174bf920772c181a376140  fragment_parte2.zip" | sha256sum -c -
+      - name: Corrigir os 2 scripts e montar o ZIP
+        shell: python
+        run: |
+          import hashlib, zipfile
+          sha = lambda b: hashlib.sha256(b).hexdigest()
+          CORRIGIR = {
+              'usa/common/script/script/7h9s': (
+                  '3dd68b55efa3cd053d8614b8baf44dbfa2dd6179ec016f6db60bd7b583e97f2f',
+                  '5da02409a6022fe1ef0dc288f626d829dfae2c93fa0e013093235e2606ac04d3',
+                  (0x2422, 0x2423, 0xd60c, 0xd60d, 0x187f6, 0x187f7, 0x2537a, 0x2537b, 0x27002, 0x27003)),
+              'usa/common/script/script/7e9a': (
+                  '73219ab612b2e55224732354eff97dbb09eded809a59e5421a60f658f022e135',
+                  'a8b437153ff769f8aa5696b1fcf470b199baee0776fc1c3df7230f5ed14c3a3f',
+                  (0xcce, 0xccf)),
+          }
+          feitos = 0
+          with zipfile.ZipFile('fragment_parte2.zip') as origem, \
+               zipfile.ZipFile('fragment_parte2_v101.zip', 'w', allowZip64=True) as destino:
+              for info in origem.infolist():
+                  dados = origem.read(info)
+                  if info.filename in CORRIGIR:
+                      antes, depois, posicoes = CORRIGIR[info.filename]
+                      assert sha(dados) == antes, info.filename + ': não é o arquivo publicado na 1.0'
+                      b = bytearray(dados)
+                      for p in posicoes:
+                          b[p] = 0
+                      assert sha(bytes(b)) == depois, info.filename + ': correção não bateu'
+                      dados = bytes(b)
+                      feitos += 1
+                  destino.writestr(info, dados, compress_type=info.compress_type)
+          assert feitos == 2
+          with zipfile.ZipFile('fragment_parte2.zip') as a, zipfile.ZipFile('fragment_parte2_v101.zip') as b:
+              assert b.testzip() is None
+              assert [i.filename for i in a.infolist()] == [i.filename for i in b.infolist()]
+              mudaram = [i.filename for i in a.infolist() if i.CRC != b.getinfo(i.filename).CRC]
+              assert sorted(mudaram) == sorted(CORRIGIR), mudaram
+          with open('fragment_parte2_v101.zip', 'rb') as f:
+              print('SHA-256', sha(f.read()))
+      - name: Anexar na release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls -l fragment_parte2_v101.zip
+          gh release upload sao-re-hf-v1.0 fragment_parte2_v101.zip --repo "${{ github.repository }}"
