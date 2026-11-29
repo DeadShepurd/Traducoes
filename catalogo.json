@@ -104,8 +104,8 @@
       "status": "pronta",
       "progresso": 100,
       "tradutor": "ShepUrd",
-      "versao": "1.0",
-      "notas": "Textos, história, menus e legendas das cutscenes traduzidos. Instalação em duas partes; o programa baixa e instala as duas em sequência.",
+      "versao": "1.0.1",
+      "notas": "Textos, história, menus e legendas das cutscenes traduzidos. Instalação em duas partes; o programa baixa e instala as duas em sequência. Versão 1.0.1: corrige o travamento nas conversas com a Argo (e nas falas da Silica sobre o treino da Pina).",
       "imagem_url": "https://raw.githubusercontent.com/DeadShepurd/Traducoes/refs/heads/main/capas/sword-art-online-re-hollow-fragment.png",
       "pagina": "https://github.com/DeadShepurd/Traducoes/releases/tag/sao-re-hf-v1.0",
       "arquivo_url": "",
@@ -120,10 +120,10 @@
           "tamanho": 1718070440
         },
         {
-          "url": "https://github.com/DeadShepurd/Traducoes/releases/download/sao-re-hf-v1.0/fragment_parte2.zip",
-          "nome": "fragment_parte2.zip",
-          "sha256": "f7342e0bdfaa178d4f6082b4f37988d54118de435e174bf920772c181a376140",
-          "tamanho": 719268455
+          "url": "https://github.com/DeadShepurd/Traducoes/releases/download/sao-re-hf-v1.0/fragment_parte2_v101.zip",
+          "nome": "fragment_parte2_v101.zip",
+          "sha256": "c587e285f89410047f79712dc2b7d38da62d3f98de254426d2dd3fd12e9987d3",
+          "tamanho": 719559104
         }
       ]
     },
