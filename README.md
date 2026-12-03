@@ -391,7 +391,7 @@ Ao relatar, diga o jogo, a versão do Relay, a versão da tradução e a mensage
 
 As traduções são e sempre serão gratuitas. Se elas te ajudaram e você quiser apoiar, qualquer valor é bem-vindo, mas é só se quiser. Obrigado!
 
-**Ko-fi:** https://ko-fi.com/shepurd · **Pix:** no botão ❤️ dentro do Relay
+**Pix:** `+5511934570716` (chave de celular; também no botão ❤️ dentro do Relay) · **Ko-fi:** https://ko-fi.com/shepurd
 
 ## ⚠️ Aviso
 
