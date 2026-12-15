@@ -5,9 +5,9 @@
 <h3 align="center">Traduções de jogos em português do Brasil, instaladas com um clique.</h3>
 
 <p align="center">
-  <a href="https://github.com/DeadShepurd/Traducoes/releases/download/relay-v3.0.0/Setup_Relay.exe"><img src="https://img.shields.io/badge/Baixar_o_Relay-3.0.0-e5484d?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o Relay 3.0.0"></a>
+  <a href="https://github.com/DeadShepurd/Traducoes/releases/latest/download/Setup_Relay.exe"><img src="https://img.shields.io/badge/Baixar_o_Relay-3.2.0-e5484d?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o Relay 3.2.0"></a>
   &nbsp;
-  <a href="#-traduções-disponíveis"><img src="https://img.shields.io/badge/Traduções-12-2a2a33?style=for-the-badge" alt="12 traduções"></a>
+  <a href="#-traduções-disponíveis"><img src="https://img.shields.io/badge/Traduções-14-2a2a33?style=for-the-badge" alt="14 traduções"></a>
   &nbsp;
   <a href="https://github.com/DeadShepurd/Traducoes/issues/new?template=pedido-de-traducao.yml"><img src="https://img.shields.io/badge/Pedir_tradução-2a2a33?style=for-the-badge" alt="Pedir uma tradução"></a>
 </p>
@@ -28,18 +28,31 @@ O Relay é o programa que coloca as traduções nos seus jogos. Você escolhe o 
   <img src="readme/relay-escuro.jpg" alt="Tela inicial do Relay" width="100%">
 </p>
 
-## 🆕 Novidades da versão 3.0
+## 🆕 Novidades das versões 3.1 e 3.2
+
+| Novidade | O que mudou |
+|---|---|
+| 🎮 **2 traduções novas** | **Sid Meier's Civilization V** (com Gods & Kings, Brave New World e as DLCs) e **Accel World VS. Sword Art Online** (textos, imagens com texto e a legenda da abertura). |
+| 🎚️ **Personalizar** | No Lost Song e no Accel World, você escolhe o que fica como no jogo, em inglês: nomes de lugares, missões, golpes, itens, monstros e, no Accel World, imagens e a legenda da abertura. O resto continua em português. |
+| 📂 **Instalação manual para mais jogos** | O botão **Gerar arquivos** monta os arquivos já traduzidos numa pasta separada, a partir do seu jogo, com um LEIA-ME. Agora no Lost Song, Accel World, Civilization V, Anno 1404, Anno 2070, Generation Zero e Naruto. |
+| 🔔 **Versão nova na hora** | Quando sai uma versão nova do Relay, uma janela mostra o que mudou e o botão **Reiniciar e atualizar**. |
+| 🧹 **Jogo desinstalado** | Se o jogo saiu da pasta, o Relay mostra a tradução como não instalada e oferece **Tirar da lista**. |
+| 🛟 **Mais seguro** | Se o Relay fechar no meio de uma instalação, na próxima vez ele desfaz o que ficou pela metade e segue. |
+
+<details>
+<summary><b>O que veio na 3.0</b></summary>
 
 | Novidade | O que mudou |
 |---|---|
 | 🎨 **Cara nova** | Visual todo refeito, com destaques, capas grandes, tema escuro e claro e uma abertura animada. |
-| 🎮 **4 traduções novas** | Sword Art Online: Lost Song, Anno 1404 History Edition, Anno 2070 e Anno 2205. |
 | 📄 **Página de cada tradução** | Abas **Sobre**, **Novidades**, **Avaliações** e **Instalação manual**. |
 | ⏸️ **Downloads melhores** | Dá para pausar e continuar, e o download retoma sozinho se a internet cair. |
 | 🔔 **Aviso de nova atualização** | Quando sai uma versão nova de uma tradução que você instalou, o card dela avisa. |
 | 💬 **Comunidade** | Perfil, pedidos de tradução, relatos de problemas, ajuda, avaliações e níveis com recompensas. |
 | 🔄 **Atualiza sozinho** | O Relay baixa e instala as próprias versões novas, conferidas por assinatura digital. |
 | 👋 **Boas-vindas** | Na primeira abertura, uma tela rápida explica como tudo funciona. |
+
+</details>
 
 ## 🧰 Facilidades
 
@@ -53,7 +66,7 @@ O Relay é o programa que coloca as traduções nos seus jogos. Você escolhe o 
 
 ## ⬇️ Baixar e instalar o Relay
 
-1. Baixe o **[Setup_Relay.exe](https://github.com/DeadShepurd/Traducoes/releases/download/relay-v3.0.0/Setup_Relay.exe)**.
+1. Baixe o **[Setup_Relay.exe](https://github.com/DeadShepurd/Traducoes/releases/latest/download/Setup_Relay.exe)**.
 2. Abra o arquivo e siga o instalador.
 3. Abra o **Relay** pelo menu Iniciar.
 
@@ -97,6 +110,16 @@ Clique em **Instalar**. Se o Relay pedir a pasta do jogo, escolha a pasta princi
 > [!TIP]
 > Não sabe onde o jogo está? Na Steam, clique com o botão direito no jogo → **Gerenciar** → **Ver arquivos locais**. Essa é a pasta que o Relay pede.
 
+### Personalizar
+
+No Lost Song e no Accel World, o botão **Personalizar** deixa você escolher o que fica como no jogo, em inglês. Sem nada marcado, fica a tradução completa. Para mudar depois, escolha de novo e clique em **Aplicar personalização**.
+
+<p align="center"><img src="readme/relay-personalizar.jpg" alt="Janela Personalizar do Accel World" width="420"></p>
+
+### Instalação manual
+
+Prefere copiar e colar? Na aba **Instalação manual**, o botão **Gerar arquivos** monta os arquivos do jogo já traduzidos numa pasta separada, a partir do seu próprio jogo e sem mexer nele, com um LEIA-ME que lista cada arquivo e onde ele vai.
+
 ### Nova atualização de uma tradução
 
 Quando sai uma versão nova de uma tradução que você já instalou, o card mostra **Nova atualização** e a página da tradução troca o botão para **Atualizar tradução**. O que mudou fica na aba **Novidades**.
@@ -130,30 +153,71 @@ Tema escuro ou claro, animações, música da abertura, atualização automátic
 
 <table>
   <tr>
-    <td width="33%" align="center" valign="top"><a href="#sword-art-online-lost-song"><img src="readme/capas/lostsong.jpg" alt="Sword Art Online: Lost Song" width="100%"></a><br><b>Sword Art Online: Lost Song</b><br>🆕 Nova</td>
-    <td width="33%" align="center" valign="top"><a href="#anno-1404-history-edition"><img src="readme/capas/anno-1404.jpg" alt="Anno 1404 History Edition" width="100%"></a><br><b>Anno 1404 History Edition</b><br>🆕 Nova</td>
-    <td width="33%" align="center" valign="top"><a href="#anno-2070"><img src="readme/capas/anno-2070.jpg" alt="Anno 2070" width="100%"></a><br><b>Anno 2070</b><br>🆕 Nova</td>
+    <td width="33%" align="center" valign="top"><a href="#sid-meiers-civilization-v"><img src="readme/capas/civilization-v.jpg" alt="Sid Meier's Civilization V" width="100%"></a><br><b>Sid Meier's Civilization V</b><br>🆕 Nova</td>
+    <td width="33%" align="center" valign="top"><a href="#accel-world-vs-sword-art-online"><img src="readme/capas/accel-world.jpg" alt="Accel World VS. Sword Art Online" width="100%"></a><br><b>Accel World VS. Sword Art Online</b><br>🆕 Nova</td>
+    <td width="33%" align="center" valign="top"><a href="#sword-art-online-lost-song"><img src="readme/capas/lostsong.jpg" alt="Sword Art Online: Lost Song" width="100%"></a><br><b>Sword Art Online: Lost Song</b><br>✅ Pronta</td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="#anno-2205"><img src="readme/capas/anno-2205.jpg" alt="Anno 2205" width="100%"></a><br><b>Anno 2205</b><br>🆕 Nova</td>
+    <td align="center" valign="top"><a href="#anno-1404-history-edition"><img src="readme/capas/anno-1404.jpg" alt="Anno 1404 History Edition" width="100%"></a><br><b>Anno 1404 History Edition</b><br>✅ Pronta</td>
+    <td align="center" valign="top"><a href="#anno-2070"><img src="readme/capas/anno-2070.jpg" alt="Anno 2070" width="100%"></a><br><b>Anno 2070</b><br>✅ Pronta</td>
+    <td align="center" valign="top"><a href="#anno-2205"><img src="readme/capas/anno-2205.jpg" alt="Anno 2205" width="100%"></a><br><b>Anno 2205</b><br>✅ Pronta</td>
+  </tr>
+  <tr>
     <td align="center" valign="top"><a href="#sword-art-online-re-hollow-fragment"><img src="readme/capas/sword-art-online-re-hollow-fragment.jpg" alt="Sword Art Online Re: Hollow Fragment" width="100%"></a><br><b>Sword Art Online Re: Hollow Fragment</b><br>✅ Pronta</td>
     <td align="center" valign="top"><a href="#balrum"><img src="readme/capas/balrum.jpg" alt="Balrum" width="100%"></a><br><b>Balrum</b><br>✅ Pronta</td>
+    <td align="center" valign="top"><a href="#x-beyond-the-frontier"><img src="readme/capas/x-beyond-the-frontier.jpg" alt="X: Beyond the Frontier" width="100%"></a><br><b>X: Beyond the Frontier</b><br>✅ Pronta</td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="#x-beyond-the-frontier"><img src="readme/capas/x-beyond-the-frontier.jpg" alt="X: Beyond the Frontier" width="100%"></a><br><b>X: Beyond the Frontier</b><br>✅ Pronta</td>
     <td align="center" valign="top"><a href="#x-tension"><img src="readme/capas/x-tension.jpg" alt="X-Tension" width="100%"></a><br><b>X-Tension</b><br>✅ Pronta</td>
     <td align="center" valign="top"><a href="#naruto-ultimate-ninja-storm"><img src="readme/capas/naruto-ultimate-ninja-storm.jpg" alt="NARUTO: Ultimate Ninja STORM" width="100%"></a><br><b>NARUTO: Ultimate Ninja STORM</b><br>✅ Pronta</td>
+    <td align="center" valign="top"><a href="#knights-of-honor-ii-sovereign"><img src="readme/capas/koh2.jpg" alt="Knights of Honor II: Sovereign" width="100%"></a><br><b>Knights of Honor II: Sovereign</b><br>✅ Pronta</td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="#knights-of-honor-ii-sovereign"><img src="readme/capas/koh2.jpg" alt="Knights of Honor II: Sovereign" width="100%"></a><br><b>Knights of Honor II: Sovereign</b><br>✅ Pronta</td>
     <td align="center" valign="top"><a href="#millennia"><img src="readme/capas/millennia.jpg" alt="Millennia" width="100%"></a><br><b>Millennia</b><br>✅ Pronta</td>
     <td align="center" valign="top"><a href="#generation-zero"><img src="readme/capas/generationzero.jpg" alt="Generation Zero" width="100%"></a><br><b>Generation Zero</b><br>✅ Pronta</td>
+    <td></td>
   </tr>
 </table>
 
 As traduções são dos **textos** dos jogos (não há dublagem). Elas foram feitas numa versão específica de cada jogo: quando o jogo recebe uma atualização grande, a tradução pode precisar de uma versão nova.
 
 <br>
+
+### Sid Meier's Civilization V
+
+<table>
+<tr>
+<td width="40%" valign="top"><img src="readme/capas/civilization-v.jpg" alt="Sid Meier's Civilization V" width="100%"></td>
+<td valign="top">
+
+Textos do jogo em português do Brasil: o jogo base, **Gods & Kings**, **Brave New World** e as DLCs (cenários, civilizações e líderes).
+
+**Pelo Relay:** feche o jogo e clique em **Instalar**. O Relay acha o jogo na Steam sozinho; se pedir, escolha a pasta que tem a pasta `Assets` e o `CivilizationV.exe`. Ele troca os textos em inglês pela tradução, guarda os originais e limpa o cache de textos do jogo, para a tradução aparecer na hora. Abra o jogo com o idioma em **English**.
+
+**Instalação manual:** na aba **Instalação manual** do Relay, **Gerar arquivos** monta os arquivos já traduzidos numa pasta separada, com um LEIA-ME. Copie e cole na pasta do jogo e apague o arquivo `Localization-Merged.db` em `Documentos\My Games\Sid Meier's Civilization 5\cache` (o jogo refaz sozinho).
+
+</td>
+</tr>
+</table>
+
+### Accel World VS. Sword Art Online
+
+<table>
+<tr>
+<td width="40%" valign="top"><img src="readme/capas/accel-world.jpg" alt="Accel World VS. Sword Art Online" width="100%"></td>
+<td valign="top">
+
+Textos do jogo, imagens com texto (títulos dos capítulos, menus, telas, duelo e HUD da batalha) e a **legenda da abertura**, com karaokê, em português do Brasil.
+
+**Pelo Relay:** feche o jogo e clique em **Instalar**. O Relay procura o jogo sozinho; se pedir, escolha a pasta que tem o `AWVSSAO.exe` e a pasta `data`. Depois, abra o jogo normalmente com o idioma em **English**.
+
+**Personalizar:** dá para deixar como no jogo, em inglês, os nomes de lugares, missões, golpes, itens e monstros, as imagens com texto e a legenda da abertura. Sem nada marcado, fica a tradução completa.
+
+**Instalação manual:** na aba **Instalação manual** do Relay, **Gerar arquivos** monta os arquivos já traduzidos numa pasta separada, a partir do seu jogo, com um LEIA-ME. Copie e cole na pasta do jogo.
+
+</td>
+</tr>
+</table>
 
 ### Sword Art Online: Lost Song
 
@@ -166,7 +230,9 @@ Textos do jogo, legendas dos vídeos e textos desenhados nas imagens em portugu�
 
 **Pelo Relay:** clique em **Instalar**. O Relay procura o jogo sozinho; se pedir, escolha a pasta que tem o `SAOLS.exe`. Depois, abra o jogo normalmente com o idioma em **English**.
 
-**Instalação manual:** não tem. A tradução é aplicada dentro dos pacotes do jogo, e quem faz isso com segurança (e desfaz depois) é o Relay.
+**Personalizar:** dá para deixar como no jogo, em inglês, os nomes de lugares, missões, golpes, itens e monstros. Sem nada marcado, fica a tradução completa.
+
+**Instalação manual:** na aba **Instalação manual** do Relay, **Gerar arquivos** monta os arquivos já traduzidos numa pasta separada, a partir do seu jogo, com um LEIA-ME. Copie e cole na pasta do jogo.
 
 </td>
 </tr>
@@ -183,7 +249,7 @@ Textos do jogo em português do Brasil.
 
 **Pelo Relay:** clique em **Instalar**. Se o Relay pedir, escolha a pasta do jogo (a que tem as pastas `maindata` e `addon`). Ele confere se o seu jogo é a mesma versão usada na tradução, monta a tradução a partir do próprio jogo e guarda o original. Depois, abra o jogo normalmente com o idioma em **English**.
 
-**Instalação manual:** não tem. A tradução é montada no seu computador, dentro de uma cópia de um pacote do próprio jogo, então só dá para instalar pelo Relay.
+**Instalação manual:** na aba **Instalação manual** do Relay, **Gerar arquivos** monta os arquivos já traduzidos numa pasta separada, a partir do seu jogo, com um LEIA-ME. Copie e cole na pasta do jogo.
 
 </td>
 </tr>
@@ -200,7 +266,7 @@ Textos do jogo em português do Brasil.
 
 **Pelo Relay:** clique em **Instalar**. Se o Relay pedir, escolha a pasta do jogo (a que tem a pasta `maindata`). Ele confere se o seu jogo é a mesma versão usada na tradução, monta a tradução a partir do próprio jogo e guarda o original. Depois, abra o jogo normalmente com o idioma em **English**.
 
-**Instalação manual:** não tem, pelo mesmo motivo do Anno 1404.
+**Instalação manual:** na aba **Instalação manual** do Relay, **Gerar arquivos** monta os arquivos já traduzidos numa pasta separada, a partir do seu jogo, com um LEIA-ME. Copie e cole na pasta do jogo.
 
 </td>
 </tr>
@@ -307,7 +373,7 @@ Edição final em português do Brasil: sistema, missões, batalhas, itens, tuto
 
 **Pelo Relay:** feche o jogo, clique em **Instalar** e escolha a pasta principal do jogo. O Relay confere o arquivo original e reconstrói o `dataRegion.cpk` com a tradução, em 152 etapas. Não interrompa no meio.
 
-**Instalação manual:** baixe o `Storm.zip` na [página da tradução](https://github.com/DeadShepurd/Traducoes/releases/tag/Storm), extraia numa pasta e copie para ela o `dataRegion.cpk` original do jogo (fica em `data\disc`). Rode o `INSTALAR_PTBR_FINAL.bat`: ele cria o `dataRegion_PTBR_FINAL.cpk`. Guarde o original e coloque o arquivo novo no lugar dele, com o nome `dataRegion.cpk`. O `LEIA-ME_FINAL.txt` dentro do ZIP explica cada passo.
+**Instalação manual:** na aba **Instalação manual** do Relay, **Gerar arquivos** monta os arquivos já traduzidos numa pasta separada, a partir do seu jogo, com um LEIA-ME. Copie e cole na pasta do jogo. Não precisa rodar o `.bat` do ZIP.
 
 </td>
 </tr>
@@ -358,7 +424,7 @@ Textos do jogo traduzidos para português do Brasil.
 
 **Pelo Relay:** feche o jogo e clique em **Instalar**. O Relay acha o jogo na Steam sozinho (se houver mais de uma instalação, escolha a pasta que tem o `GenerationZero_F.exe`). A preparação pode demorar e precisa de espaço livre. Depois, abra o jogo normalmente com o idioma em **English**. Os áudios continuam os originais.
 
-**Instalação manual:** não tem. A tradução é aplicada dentro dos arquivos de recursos do jogo (TAB/ARC), e extrair o ZIP na pasta do jogo não funciona.
+**Instalação manual:** na aba **Instalação manual** do Relay, **Gerar arquivos** monta os arquivos já traduzidos numa pasta separada, a partir do seu jogo, com um LEIA-ME. Copie e cole na pasta do jogo. Extrair o ZIP direto na pasta do jogo não funciona.
 
 </td>
 </tr>
