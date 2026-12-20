@@ -5,7 +5,7 @@
 <h3 align="center">Traduções de jogos em português do Brasil, instaladas com um clique.</h3>
 
 <p align="center">
-  <a href="https://github.com/DeadShepurd/Traducoes/releases/latest/download/Setup_Relay.exe"><img src="https://img.shields.io/badge/Baixar_o_Relay-3.2.0-e5484d?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o Relay 3.2.0"></a>
+  <a href="https://github.com/DeadShepurd/Traducoes/releases/latest/download/Setup_Relay.exe"><img src="https://img.shields.io/badge/Baixar_o_Relay-3.3.0-e5484d?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o Relay 3.3.0"></a>
   &nbsp;
   <a href="#-traduções-disponíveis"><img src="https://img.shields.io/badge/Traduções-14-2a2a33?style=for-the-badge" alt="14 traduções"></a>
   &nbsp;
@@ -28,7 +28,19 @@ O Relay é o programa que coloca as traduções nos seus jogos. Você escolhe o 
   <img src="readme/relay-escuro.jpg" alt="Tela inicial do Relay" width="100%">
 </p>
 
-## 🆕 Novidades das versões 3.1 e 3.2
+## 🆕 Novidades da versão 3.3
+
+| Novidade | O que mudou |
+|---|---|
+| 🔔 **Avisos na Comunidade** | Quando alguém responde você, aparece um número ao lado de **Comunidade**, um sino com a lista de avisos e uma notificação pequena no canto da tela. |
+| 📣 **Marcar alguém com @** | Ao responder, digite **@** e escolha a pessoa. Com @, só quem foi marcado recebe o aviso. |
+| 🏁 **Missão concluída** | Quando a tradução de um pedido fica pronta, o pedido ganha a faixa **Missão concluída**, com um botão para a página da tradução, e quem pediu é avisado. |
+| 📖 **Jogos em ChoiceScript** | O Relay agora instala traduções dos jogos de texto da Choice of Games e da Hosted Games na Steam. As traduções aparecem na lista conforme forem publicadas. |
+| 🧷 **Arquivo aberto em outro programa** | Se o jogo, a Steam ou o antivírus estiver usando um arquivo do jogo, o Relay avisa logo no começo e diz qual programa fechar. |
+| 🛡️ **Mais proteção** | Downloads que falhavam com erro de certificado em alguns computadores agora funcionam, e uma tradução não aceita mais a pasta de outro jogo por engano. |
+
+<details>
+<summary><b>O que veio na 3.1 e na 3.2</b></summary>
 
 | Novidade | O que mudou |
 |---|---|
@@ -38,6 +50,8 @@ O Relay é o programa que coloca as traduções nos seus jogos. Você escolhe o 
 | 🔔 **Versão nova na hora** | Quando sai uma versão nova do Relay, uma janela mostra o que mudou e o botão **Reiniciar e atualizar**. |
 | 🧹 **Jogo desinstalado** | Se o jogo saiu da pasta, o Relay mostra a tradução como não instalada e oferece **Tirar da lista**. |
 | 🛟 **Mais seguro** | Se o Relay fechar no meio de uma instalação, na próxima vez ele desfaz o que ficou pela metade e segue. |
+
+</details>
 
 <details>
 <summary><b>O que veio na 3.0</b></summary>
@@ -135,6 +149,8 @@ As traduções instaladas aparecem em **Instaladas**, na barra ao lado. Na pági
 ### Comunidade
 
 Peça traduções, vote nos pedidos dos outros, relate problemas e tire dúvidas. Para escrever, crie um perfil (é rápido); para ler, nem precisa.
+
+Quando alguém responde você, o Relay avisa: aparece um número ao lado de **Comunidade**, e o sino mostra os avisos. Para chamar alguém, digite **@** na resposta e escolha a pessoa. Quando a tradução de um pedido fica pronta, ele ganha a faixa **Missão concluída**.
 
 <p align="center"><img src="readme/gifs/relay-comunidade.gif" alt="Comunidade" width="100%"></p>
 
