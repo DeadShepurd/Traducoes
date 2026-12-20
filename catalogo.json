@@ -44,7 +44,7 @@
       "status": "pronta",
       "progresso": 100,
       "tradutor": "ShepUrd",
-      "versao": "1.0",
+      "versao": "1.1",
       "notas": "Textos do jogo, imagens com texto (títulos dos capítulos, menus, telas, duelo e HUD) e a legenda da abertura, com karaokê, em português do Brasil. Em Personalizar, dá para deixar como no jogo o que preferir. Abra o jogo com o idioma em English.",
       "imagem_url": "https://raw.githubusercontent.com/DeadShepurd/Traducoes/refs/heads/main/capas/accel-world-vs-sword-art-online.png?v=2",
       "pagina": "https://github.com/DeadShepurd/Traducoes/releases/tag/awsao-v1.0",
@@ -54,8 +54,8 @@
         {
           "url": "https://github.com/DeadShepurd/Traducoes/releases/download/awsao-v1.0/awsao.zip",
           "nome": "awsao.zip",
-          "sha256": "2437a31906df51aa14fa56b0efa78c5f4ab426d56b27df2bcf5b976783720d99",
-          "tamanho": 6331247
+          "sha256": "8952c0436e1988c7a776f58b4087cd22548d0447fe9c8dfeadaa7b0eb507894d",
+          "tamanho": 6317268
         }
       ]
     },
